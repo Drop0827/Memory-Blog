@@ -28,7 +28,6 @@ import Waves from '@/components/Waves/index.vue'
 import AppNavbar from '@/components/Layout/AppNavbar.vue'
 import AppSidebar from '@/components/Layout/AppSidebar.vue'
 import Pagination from '@/components/Pagination/index.vue'
-import AstronautImg from '@/assets/image/astronaut.png'
 
 // 图床链接
 const BgImg = ref('https://bu.dusays.com/2026/02/04/698346b1404a4.jpg') // 2.jpg
